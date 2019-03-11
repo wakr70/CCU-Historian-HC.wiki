@@ -1,7 +1,7 @@
 ## Installation  
 1. Install first [CCU-Historian](https://github.com/mdzio/ccu-historian), as some directory and the web server will be used  
 
-2. create below **/usr/local/addons/ccu-historian/ccu-historian/webapp/custom** an new directory like **"h2-highchart"**  
+2. create below **/usr/local/addons/ccu-historian/ccu-historian/webapp/custom** a new directory like **"h2-highchart"**  
   
 3. copy all files from directory "h2-highchart" to above created directory.  
   
