@@ -1,5 +1,6 @@
 ### CCU-Historian-H2-HighChart!
-* [Home](Home)  
+* [Home](Home) 
+* [Installation](Installation)  
 * [HTTP-Link Parameter](Parameter)  
 * [Themes Overview](Themes)  
 ### Aggregation:  

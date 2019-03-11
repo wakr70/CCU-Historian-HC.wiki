@@ -1,8 +1,6 @@
 ### Welcome to the CCU-Historian-H2-HighChart wiki!
-
-
+* [Installation of H2-HighChart](Installation)
 * [HTTP-Link Parameter](Parameter)
-
 * [Themes Overview](Themes)
 
 ## Aggregation Examples:
