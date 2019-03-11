@@ -23,7 +23,7 @@
 ![](images/Theme_grid-light.png)    
 
 ##  Theme: grid  
-![](images/Theme_grid.PNG)   
+![](images/Theme_grid.png)   
 
 ##  Theme: skies  
 ![](images/Theme_skies.png)   
