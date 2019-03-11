@@ -7,5 +7,5 @@
 * [TIME_ON](TIME_ON-Aggregation)  
 * [MIN-MAX](MIN-MAX-Aggregation)  
 ### Comparisation:  
-* [last year](LAST_YEAR-Comparisation)
+* [last month](LAST_MONTH-Comparisation)
   

@@ -11,5 +11,5 @@
 * [MIN-MAX aggreation on temperature](MIN-MAX-Aggregation)
 
 ## Comparisation Examples:
-* [Compare to last year](LAST_YEAR-Comparisation)
+* [Compare to last month](LAST_MONTH-Comparisation)
 
