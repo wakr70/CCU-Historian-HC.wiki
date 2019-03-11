@@ -1,5 +1,5 @@
 Normal Chart without any Aggregation:  
-![](images/Chart no aggregation.png)  
+![](images/chart_no_aggregation.png)  
 
 Change Aggregation to (see yellow fields):
 1. Delta Aggreation
