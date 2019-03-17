@@ -12,5 +12,8 @@
 * [Compare to last month](LAST_MONTH-Comparisation)
 
 
+## Stacking Examples:
+* [Stacking Energycounters with total](Stacking_EnergyCount)
+
 **A lot of settings can be change to customize the chart on your wishes!**  
 ![](images/chart_dialogs.png)  
