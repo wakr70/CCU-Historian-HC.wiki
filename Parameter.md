@@ -7,7 +7,8 @@ http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1
 &filterkey=(text) - text filter  
 &room=(text) - room filter  
 &function=(text) - function filter  
-&filterline=(false,0,1,2) - define content on screen, 0-no menue and no filterline, 1-no menue, 2-no filterline  
+&filterline=(false,0,1,2) - define content on screen, 0-no menue and no filterline, 1-no menue, 2-no filterline
+&dpfilter=(0,1,2,3) - define datapoint are shown, 0-no inactive no hidden, 1-no hidden, 2-no inactive, 3-all  
 &zoom=(hours) - define the zoom area in hours  
 &title=(text) - define title text  
 &subtitle=(text) - define subtitle text  
@@ -34,6 +35,7 @@ http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1
    * D0 - Dashtype (0-solid,1-Dash,2-DashDot,3-Dot,4-LongDash,5-LongDashDot,6-LongDashDotDot,7-ShortDash,
           8-ShortDashDot,9-ShortDashDotDot,10-ShortDot
    * W2 - Line width (0-10)
+   * S0 - Stacking 0-no stacking, 1-5 group for stacking
    * X1 - Multiplication factor of value, standard 1 = no effect
    * O0 - Offset, will be add to every value
    * U(text) - Unit which should be used  
