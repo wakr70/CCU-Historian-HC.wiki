@@ -13,15 +13,15 @@ http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1
 &title=(text) - define title text  
 &subtitle=(text) - define subtitle text  
 &legend=(false,0,1,2,3,4,5,6) - 0-no legend displayed, 1-left,2-right,3-in chart top,4-in chart bottom,5-top,6-bottom  
-&navigator=(false,0,1) - define if navigator is displayed, 0-not, 1-is displayed  
+&navigator=(false,0,1,2,3,4) - define if navigator is displayed, 0-navigator+scrollbar, 1-navigator, 2-scrollbar, 3-only menue, 4-nothing  
 &theme=<them name> - following themes are supported dark-green, avocado, dark-blue, dark-unica, gray, grid-light, grid, skies, sunset  
 &refresh=(seconds) - define refresh time, after defined time the new values will be reloaded and displayed  
 &daylight=(false,0,1,2,3) - 0-no background, 1-yellow day/gray night, 2-lines at 06:00/22:00, 3-lines at 00:00  
 &labels=(true,0,1,2) - display data point labels with values, 0-no labels, 1-line name on last data point, 2-value labels  
 
 
-## Parameters for &dp=<CCU-Historian-ID>|A0|Y0|L0|F0|C0|M0|V2...  
-   * (ID) - CCU-Historian-ID
+## Parameters for &dp=id|A0|Y0|L0|F0|C0|M0|V2...  
+   * id - CCU-Historian-ID
    * A0 - Aggregation (0-no, 1-dyn, 2-delta, 3-min/max, 4-sum, 5-TIME_ON, 6-Time round to min., 7-delta+(only positiv changes))
    * T1 - Aggregation Time (0-dyn, 1-dyn. 15min, 2-no/hour/day, 3-fix hour, 4-fix day, 5-fix week, 6-fix month, 7-fix quarter, 8-fix year, 9-fix 3 hours, 10-fix 6 hours, 11-fix 8 hours, 12-fix 12 hours   
    * Y0 - Y-axis (0-19)
