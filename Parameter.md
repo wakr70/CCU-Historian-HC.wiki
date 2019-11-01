@@ -1,6 +1,6 @@
 
 By starting H2-HighChart you can handover a lot of settings, how it should be display and what:  
-http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1|V1|A1,???&yaxis=Y0|P0|A1|L5|H70|G11|F0|TWatt,???&room=??&function=??&filterkey=??&zoom=??&legend=false&navigator=false&labels=true&daylight=false&filterline=false&theme=dark-green
+http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1|V1|A1,???&yaxis=Y0|P0|A1|L5|H70|G11|F0|TWatt,???&room=??&function=??&filterkey=??&zoom=??&legend=false&navigator=false&labels=true&daylight=false&grid=3&filterline=false&theme=dark-green
 
 ## Parameter:
 &periode=(hours) - define periode for loaded data points  
@@ -16,7 +16,8 @@ http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1
 &navigator=(false,0,1,2,3,4) - define if navigator is displayed, 0-navigator+scrollbar, 1-navigator, 2-scrollbar, 3-only menue, 4-nothing  
 &theme=<them name> - following themes are supported dark-green, avocado, dark-blue, dark-unica, gray, grid-light, grid, skies, sunset  
 &refresh=(seconds) - define refresh time, after defined time the new values will be reloaded and displayed  
-&daylight=(false,0,1,2,3) - 0-no background, 1-yellow day/gray night, 2-lines at 06:00/22:00, 3-lines at 00:00  
+&daylight=(false,0,1,2,3) - 0-no background, 1-yellow day/gray night, 2-lines at 06:00/22:00, 3-lines at 00:00
+&grid=(0,1,2,3,4,5,6) - 0-no grid, 1-horz., 2-vert., 3-both, 4-horz+, 5-vert.+, 6-both+  
 &labels=(true,0,1,2) - display data point labels with values, 0-no labels, 1-line name on last data point, 2-value labels  
 
 
