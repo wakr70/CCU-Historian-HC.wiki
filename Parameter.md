@@ -14,7 +14,8 @@ http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1
 &subtitle=(text) - define subtitle text  
 &legend=(false,0,1,2,3,4,5,6) - 0-no legend displayed, 1-left,2-right,3-in chart top,4-in chart bottom,5-top,6-bottom     
 &navigator=(false,0,1,2,3,4) - define if navigator is displayed, 0-navigator+scrollbar, 1-navigator, 2-scrollbar, 3-only menue, 4-nothing     
-&theme=<them name> - following themes are supported dark-green, avocado, dark-blue, dark-unica, gray, grid-light, grid, skies, sunset  
+&theme=<them name> - following themes are supported standard, standard-light, standard-dark, dark-green, avocado, dark-blue, dark-unica, gray, grid-light, grid, skies, sunset,transparent
+&fontsize=<number> - values between 8 - 100 are possible (new parameter available in version 5.2)
 &refresh=(seconds) - define refresh time, after defined time the new values will be reloaded and displayed  
 &daylight=(false,0,1,2,3) - 0-no background, 1-yellow day/gray night, 2-lines at 06:00/22:00, 3-lines at 00:00   
 &grid=(0,1,2,3,4,5,6) - 0-no grid, 1-horz., 2-vert., 3-both, 4-horz+, 5-vert.+, 6-both+  
