@@ -9,7 +9,7 @@ old format with only not default values:
 
 http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1|V1|A1,???&yaxis=Y0|P0|A1|L5|H70|G11|F0|TWatt,???&room=??&function=??&filterkey=??&zoom=??&legend=false&navigator=false&labels=true&daylight=false&grid=3&filterline=false&theme=dark-green
 
-## Parameter:
+## Parameter: 
 * &periode=(hours) - define periode for loaded data points  
 * &filterkey=(text) - text filter  
 * &room=(text) - room filter  
