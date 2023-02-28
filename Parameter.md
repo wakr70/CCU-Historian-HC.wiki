@@ -2,29 +2,31 @@
 By starting H2-HighChart you can handover a lot of settings, how it should be display and what:  
 
 new format with compressed settings and full information: (new logic is coming with release 5.6)
+
 http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=1084|A7|T1|Y0|L2|F22|C0|M0|D0|W2|S0|X1|O0|V2&yaxis=Y0|P0|C0|A0|L0|H0|G11|F1|TWatt&setting=L1|N0|P0|D0|G3|F1|I0|Bstandard|O14|R0|T|S
 
 old format with only not default values:
+
 http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1|V1|A1,???&yaxis=Y0|P0|A1|L5|H70|G11|F0|TWatt,???&room=??&function=??&filterkey=??&zoom=??&legend=false&navigator=false&labels=true&daylight=false&grid=3&filterline=false&theme=dark-green
 
 ## Parameter:
-&periode=(hours) - define periode for loaded data points  
-&filterkey=(text) - text filter  
-&room=(text) - room filter  
-&function=(text) - function filter  
-&filterline=(false,0,1,2) - define content on screen, 0-no menue and no filterline, 1-no menue, 2-no filterline  
-&dpfilter=(0,1,2,3) - define datapoint are shown, 0-no inactive no hidden, 1-no hidden, 2-no inactive, 3-all  
-&zoom=(hours) - define the zoom area in hours   
-&title=(text) - define title text  
-&subtitle=(text) - define subtitle text  
-&legend=(false,0,1,2,3,4,5,6) - 0-no legend displayed, 1-left,2-right,3-in chart top,4-in chart bottom,5-top,6-bottom     
-&navigator=(false,0,1,2,3,4) - define if navigator is displayed, 0-navigator+scrollbar, 1-navigator, 2-scrollbar, 3-only menue, 4-nothing     
-&theme=<them name> - following themes are supported standard, standard-light, standard-dark, dark-green, avocado, dark-blue, dark-unica, gray, grid-light, grid, skies, sunset,transparent
-&fontsize=<number> - values between 8 - 100 are possible (new parameter available in version 5.2)
-&refresh=(seconds) - define refresh time, after defined time the new values will be reloaded and displayed  
-&daylight=(false,0,1,2,3) - 0-no background, 1-yellow day/gray night, 2-lines at 06:00/22:00, 3-lines at 00:00   
-&grid=(0,1,2,3,4,5,6) - 0-no grid, 1-vert., 2-horz., 3-both, 4-vert.+, 5-horz+, 6-both+
-&labels=(true,0,1,2) - display data point labels with values, 0-no labels, 1-line name on last data point, 2-value labels     
+* &periode=(hours) - define periode for loaded data points  
+* &filterkey=(text) - text filter  
+* &room=(text) - room filter  
+* &function=(text) - function filter  
+* &filterline=(false,0,1,2) - define content on screen, 0-no menue and no filterline, 1-no menue, 2-no filterline  
+* &dpfilter=(0,1,2,3) - define datapoint are shown, 0-no inactive no hidden, 1-no hidden, 2-no inactive, 3-all  
+* &zoom=(hours) - define the zoom area in hours   
+* &title=(text) - define title text  
+* &subtitle=(text) - define subtitle text  
+* &legend=(false,0,1,2,3,4,5,6) - 0-no legend displayed, 1-left,2-right,3-in chart top,4-in chart bottom,5-top,6-bottom     
+* &navigator=(false,0,1,2,3,4) - define if navigator is displayed, 0-navigator+scrollbar, 1-navigator, 2-scrollbar, 3-only menue, 4-nothing     
+* &theme=<them name> - following themes are supported standard, standard-light, standard-dark, dark-green, avocado, dark-blue, dark-unica, gray, grid-light, grid, skies, sunset,transparent
+* &fontsize=<number> - values between 8 - 100 are possible (new parameter available in version 5.2)
+* &refresh=(seconds) - define refresh time, after defined time the new values will be reloaded and displayed  
+* &daylight=(false,0,1,2,3) - 0-no background, 1-yellow day/gray night, 2-lines at 06:00/22:00, 3-lines at 00:00   
+* &grid=(0,1,2,3,4,5,6) - 0-no grid, 1-vert., 2-horz., 3-both, 4-vert.+, 5-horz+, 6-both+  
+* &labels=(true,0,1,2) - display data point labels with values, 0-no labels, 1-line name on last data point, 2-value labels     
 
 ## Parameters for &dp=id|A0|Y0|L0|F0|C0|M0|V2...  
    * id - CCU-Historian-ID   
@@ -65,7 +67,10 @@ http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1
    * F1  - (false,0,1,2) - define content on screen, 0-no menue and no filterline, 1-no menue, 2-no filterline
    * I0  - (0,1,2,3) - define datapoint are shown, 0-no inactive no hidden, 1-no hidden, 2-no inactive, 3-all  
    * B(name) - following themes are supported standard, standard-light, standard-dark, dark-green, avocado, dark-blue, dark-unica, gray, grid-light, grid, skies, sunset,transparent
-   * O14 - <number> - values between 8 - 100 are possible (new parameter available in version 5.2) default 14
+   * O14 - <number> - fontsize values between 8 - 100 are possible (new parameter available in version 5.2) default 14
+   * C1  - (0-12) crosshair different versions 1px and 3px
+   * M1  - (0-5) tooltip different versions
+   * H1  - (0-6) highlighting lines different verions
    * R0  - (seconds) - define refresh time, after defined time the new values will be reloaded and displayed (0 - disable, default 60)
    * T(text) - define title text
    * S(text) - define subtitle text
