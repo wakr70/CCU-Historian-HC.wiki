@@ -23,7 +23,7 @@ http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1
 &fontsize=<number> - values between 8 - 100 are possible (new parameter available in version 5.2)
 &refresh=(seconds) - define refresh time, after defined time the new values will be reloaded and displayed  
 &daylight=(false,0,1,2,3) - 0-no background, 1-yellow day/gray night, 2-lines at 06:00/22:00, 3-lines at 00:00   
-&grid=(0,1,2,3,4,5,6) - 0-no grid, 1-vert., 2-horz., 3-both, 4-vert.+, 5-horz+, 6-both+
+&grid=(0,1,2,3,4,5,6) - 0-no grid, 1-horz., 2-vert., 3-both, 4-horz+, 5-vert.+, 6-both+  
 &labels=(true,0,1,2) - display data point labels with values, 0-no labels, 1-line name on last data point, 2-value labels     
 
 ## Parameters for &dp=id|A0|Y0|L0|F0|C0|M0|V2...  
@@ -61,7 +61,7 @@ http://(host):(port)/custom/h2-highchart/H2-HighChart.gy?periode=??&dp=131|Y5|L1
    * N3  - (false,0,1,2,3,4) - define if navigator is displayed, 0-navigator+scrollbar, 1-navigator, 2-scrollbar, 3-only menue, 4-nothing
    * P2  - (true,0,1,2) - display data point labels with values, 0-no labels, 1-line name on last data point, 2-value labels
    * D0  - (false,0,1,2,3) - 0-no background, 1-yellow day/gray night, 2-lines at 06:00/22:00, 3-lines at 00:00
-   * G3  - (0,1,2,3,4,5,6) - 0-no grid, 1-vert., 2-horz., 3-both, 4-vert.+, 5-horz+, 6-both+
+   * G3  - (0,1,2,3,4,5,6) - 0-no grid, 1-horz., 2-vert., 3-both, 4-horz+, 5-vert.+, 6-both+
    * F1  - (false,0,1,2) - define content on screen, 0-no menue and no filterline, 1-no menue, 2-no filterline
    * I0  - (0,1,2,3) - define datapoint are shown, 0-no inactive no hidden, 1-no hidden, 2-no inactive, 3-all  
    * B(name) - following themes are supported standard, standard-light, standard-dark, dark-green, avocado, dark-blue, dark-unica, gray, grid-light, grid, skies, sunset,transparent
