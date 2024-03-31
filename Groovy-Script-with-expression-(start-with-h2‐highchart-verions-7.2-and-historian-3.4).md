@@ -76,4 +76,16 @@ Last line should be the variable for the timeserie and you should have similar r
 
 4. SHIFT-Click on the data point in the Legend to get the Line Setting popup:
 
+![Script_line_cust](https://github.com/wakr70/CCU-Historian-HC/assets/47642021/998291e7-5931-4ac7-a55c-4c80cea48ed4)
+
+5. Fill field script and change .read()
+
+.read(new Date()-7,new Date()) should be change to:  .read(BeginDate,EndDate)
+* BeginDate will be automatic replaced with the right new Date(unix timestamp) for begin date
+* EndDate will be automatic replacte with the right new Date(unix timestamp) for end date
+
+6. leave line setting popug with button "Default" to save script to the historian database in table DATA_POINTS field CUSTOM
+
+This will enable you to use the save script in Favorits and Links
+
 
