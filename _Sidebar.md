@@ -16,4 +16,4 @@
 * [Stacking Energy](Stacking_EnergyCount)
   
 ### Groovy Script with Expressions
-* [Groovy-Script-with-expression-(start-with-h2‐highchart-verions-7.2-and-historian-3.4)](Groovy-Script-with-expression)
+* [Groovy-Script-with-expression](Groovy-Script-with-expression-(start-with-h2‐highchart-verions-7.2-and-historian-3.4))
