@@ -1,0 +1,79 @@
+Please following below steps:
+
+1. Create new Data Point with Identifier "SCRIPT", use below script:
+
+```
+// *** Benutzerdatenpunkt anlegen V1.0.0 ***
+
+// Für Benutzerdatenpunkte muss immer die Schnittstelle "User" verwendet werden.
+createDataPoint("User", "000001:1", "SCRIPT") {
+
+  // Eigenschaften setzen.
+  attributes.displayName="Stromzähler Summe"
+  attributes.room="CalcRoom"
+  attributes.function="CalcFunc"
+  attributes.comment="Über Script berechnete Werte"
+
+  // Messbereich und Einheit setzen.
+  attributes.maximum=999999999
+  attributes.unit="kWh"
+  attributes.minimum=0
+
+  // Folgende Typen sind zulässig: FLOAT, STRING, BOOL, ACTION, ALARM, INTEGER, ENUM
+  attributes.type="FLOAT"
+
+  // Bei stetigen Messwerten auf true setzen (z.B. Zähler, Temperatur, Füllstand) und bei
+  // unstetigen auf false setzen (z.B. Schalter, Aufzählung). 
+  continuous=true
+
+  // Zyklisches Aktualisieren der Meta-Informationen aus der CCU abschalten.
+  // Ansonsten werden die obigen Einstellungen irgendwann wieder überschrieben.
+  noSynchronization=true
+  
+  historyDisabled=false
+  historyHidden=false
+  
+}
+
+// *** Skript ***
+
+def createDataPoint(interfaceId, address, identifier, configure) {
+  def id=new DataPointIdentifier(interfaceId, address, identifier)
+  def dp=database.getDataPoint(id)
+  def exists=(dp!=null)
+  if (!exists) {
+    dp=new DataPoint(id: id)
+  }
+  configure.delegate=dp
+  configure.resolveStrategy=Closure.DELEGATE_ONLY
+  configure()
+  dp.historyString=(dp.attributes.type=="STRING")
+  if (exists) {
+    database.updateDataPoint(dp)
+    println "Datenpunkt $id wurde aktualisiert."
+  } else {
+    database.createDataPoint(dp)
+    println "Datenpunkt $id wurde neu angelegt."
+  }
+}
+```
+
+2. Test new Script in "Scriptumgebung" 
+```
+a1=dataPoint(1083).average(daily()).read(new Date()-7,new Date())
+```
+Last line should be the variable for the timeserie and you should have similar result like below:
+```
+2024-03-25 00:00:00.000, 383.52, 2
+2024-03-26 00:00:00.000, 383.52, 2
+2024-03-27 00:00:00.000, 383.52, 2
+2024-03-28 00:00:00.000, 383.52, 2
+2024-03-29 00:00:00.000, 383.52, 2
+2024-03-30 00:00:00.000, 383.52, 2
+```
+
+3. Clear browser cache to get new created Datapoints in the legend
+
+4. SHIFT-Click on the data point in the Legend to get the Line Setting popup:
+
+
