@@ -93,4 +93,7 @@ In Version 7.3 the short scripting was added additionaly which implement Histori
 a1=dataPoint(1083).average(daily())
 ```
 
+[Historian -> Skriptausdrücke](https://github.com/mdzio/ccu-historian/wiki/Skriptausdr%C3%BCcke)
+
+[Historian -> Expressions](https://github.com/mdzio/ccu-historian/wiki/Skriptumgebung#expression-ab-v340)
 
