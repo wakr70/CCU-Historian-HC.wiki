@@ -63,7 +63,7 @@ def createDataPoint(interfaceId, address, identifier, configure) {
 
 2. Test new Script in "Scriptumgebung" 
 ```
-a1=dataPoint(1083).average(daily()).read(new Date()-7,new Date())
+a1=dataPoint(1083).average(hourly()).read(new Date()-7,new Date())
 ```
 Last line should be the variable for the timeserie and you should have similar result like below:
 ```
@@ -93,7 +93,7 @@ This will enable you to use the save script in Favorits and Links
 
 In Version 7.3 the short scripting was added additionaly which implement Historian methode "calculateTimeSeries" and this would work with e.g. below script:
 ```
-dataPoint(123).average(daily())
+dataPoint(123).average(hourly())
 ```
 
 [Historian -> Skriptausdrücke](https://github.com/mdzio/ccu-historian/wiki/Skriptausdr%C3%BCcke)
