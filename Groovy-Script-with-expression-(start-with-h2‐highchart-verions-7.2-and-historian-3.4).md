@@ -13,6 +13,9 @@ createDataPoint("User", "000001:1", "SCRIPT") {
   attributes.room="CalcRoom"
   attributes.function="CalcFunc"
   attributes.comment="Über Script berechnete Werte"
+  
+  // Script Feld vorfüllen
+  attributes.custom.Script="dataPoint(123).average(hourly())"
 
   // Messbereich und Einheit setzen.
   attributes.maximum=999999999
