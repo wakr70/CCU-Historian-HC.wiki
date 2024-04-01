@@ -88,4 +88,9 @@ Last line should be the variable for the timeserie and you should have similar r
 
 This will enable you to use the save script in Favorits and Links
 
+In Version 7.3 the short scripting was added additionaly which implement Historian methode "calculateTimeSeries" and this would work with e.g. below script:
+```
+a1=dataPoint(1083).average(daily())
+```
+
 
