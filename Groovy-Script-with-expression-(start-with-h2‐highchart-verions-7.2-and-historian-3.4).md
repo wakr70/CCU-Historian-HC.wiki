@@ -93,7 +93,7 @@ This will enable you to use the save script in Favorits and Links
 
 In Version 7.3 the short scripting was added additionaly which implement Historian methode "calculateTimeSeries" and this would work with e.g. below script:
 ```
-a1=dataPoint(1083).average(daily())
+dataPoint(123).average(daily())
 ```
 
 [Historian -> Skriptausdrücke](https://github.com/mdzio/ccu-historian/wiki/Skriptausdr%C3%BCcke)
