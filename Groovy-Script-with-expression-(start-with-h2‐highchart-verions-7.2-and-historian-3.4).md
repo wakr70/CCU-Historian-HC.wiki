@@ -1,6 +1,6 @@
 Please following below steps:
 
-1. Create new Data Point with Identifier "SCRIPT", use below script:
+1. Create new Data Point with Identifier "SCRIPT", use below script:  (now also possible over H2-HighChart Menü->Script DP anlegen)
 
 ```
 // *** Benutzerdatenpunkt anlegen V1.0.0 ***
